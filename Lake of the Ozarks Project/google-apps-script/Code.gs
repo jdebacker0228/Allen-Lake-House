@@ -41,7 +41,7 @@
 // ── Configuration — fill these in ─────────────────────────────────────────
 const SHEET_ID       = 'YOUR_SHEET_ID_HERE'    // ← Google Sheet ID
 const ADMIN_PASSWORD = 'lake2024!'              // ← must match .env VITE_ADMIN_PASSWORD
-const APP_URL        = 'YOUR_APP_URL_HERE'      // ← e.g. https://your-site.netlify.app
+const APP_URL        = 'https://jdebacker0228.github.io/Allen-Lake-House/'      // ← e.g. https://your-site.netlify.app
                                                 //   or http://localhost:5173 for local dev
 
 // Admin email addresses that always receive copies
